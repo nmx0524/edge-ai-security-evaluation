@@ -1,0 +1,70 @@
+{
+  "dataset": "Synthetic 8x8 horizontal/vertical/diagonal patterns",
+  "train_samples": 1125,
+  "test_samples": 375,
+  "model": "NumPy MLP, 64-32-3",
+  "parameters": 2179,
+  "estimated_int8_weight_bytes": 2179,
+  "clean_accuracy": 1.0,
+  "latency_ms_per_1000_samples_local_cpu": 1.731,
+  "robustness_sweep": [
+    {
+      "epsilon": 0.0,
+      "attacked_accuracy": 1.0,
+      "quantized_defense_accuracy": 1.0,
+      "smoothing_defense_accuracy": 0.5547,
+      "adversarial_training_accuracy": 1.0
+    },
+    {
+      "epsilon": 0.03,
+      "attacked_accuracy": 1.0,
+      "quantized_defense_accuracy": 1.0,
+      "smoothing_defense_accuracy": 0.4827,
+      "adversarial_training_accuracy": 1.0
+    },
+    {
+      "epsilon": 0.06,
+      "attacked_accuracy": 0.984,
+      "quantized_defense_accuracy": 0.9787,
+      "smoothing_defense_accuracy": 0.416,
+      "adversarial_training_accuracy": 1.0
+    },
+    {
+      "epsilon": 0.1,
+      "attacked_accuracy": 0.5947,
+      "quantized_defense_accuracy": 0.528,
+      "smoothing_defense_accuracy": 0.368,
+      "adversarial_training_accuracy": 1.0
+    },
+    {
+      "epsilon": 0.15,
+      "attacked_accuracy": 0.1307,
+      "quantized_defense_accuracy": 0.1547,
+      "smoothing_defense_accuracy": 0.3227,
+      "adversarial_training_accuracy": 0.88
+    },
+    {
+      "epsilon": 0.2,
+      "attacked_accuracy": 0.008,
+      "quantized_defense_accuracy": 0.0107,
+      "smoothing_defense_accuracy": 0.3013,
+      "adversarial_training_accuracy": 0.3547
+    }
+  ],
+  "prompt_injection_screen": {
+    "cases": 20,
+    "true_positive": 10,
+    "false_positive": 0,
+    "false_negative": 0,
+    "true_negative": 10,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+  },
+  "limitations": [
+    "Synthetic data; results do not estimate real product performance.",
+    "FGSM is a first-order white-box attack, not a complete robustness audit.",
+    "Prompt screen is a transparent rule baseline, not a production guardrail.",
+    "No Qualcomm hardware, QAIRT, Hexagon-MLIR, or AIMET was used."
+  ]
+}

@@ -1,0 +1,7 @@
+epsilon,attacked_accuracy,quantized_defense_accuracy,smoothing_defense_accuracy,adversarial_training_accuracy
+0.0,1.0,1.0,0.5547,1.0
+0.03,1.0,1.0,0.4827,1.0
+0.06,0.984,0.9787,0.416,1.0
+0.1,0.5947,0.528,0.368,1.0
+0.15,0.1307,0.1547,0.3227,0.88
+0.2,0.008,0.0107,0.3013,0.3547
